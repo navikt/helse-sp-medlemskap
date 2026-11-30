@@ -11,7 +11,7 @@ smiley4-ktor-openapi-tools = "5.7.0"
 smiley4-schema-kenerator = "2.7.2"
 tbd-libs = "20261125.1015"
 rapidsAndRivers = "2026111908531795074794"
-sykepengerGradlePlugins = "20261029.1945"
+sykepengerGradlePlugins = "20261129.0010"
 testcontainers = "2.0.5"
 
 [libraries]
