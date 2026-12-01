@@ -26,16 +26,7 @@ spec:
       destinations:
         - id: elastic
         - id: loki
-  resources:
-    requests:
-      cpu: 100m
-      memory: 512Mi
-    limits:
-      memory: 512Mi
   leaderElection: true
-  replicas:
-    min: 4
-    max: 4
   strategy:
     rollingUpdate:
       maxSurge: 50%

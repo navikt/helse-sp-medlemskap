@@ -1,4 +1,13 @@
 spec:
+  resources:
+    requests:
+      cpu: 100m
+      memory: 1Gi
+    limits:
+      memory: 1Gi
+  replicas:
+    min: 4
+    max: 4
   gcp:
     sqlInstances:
       - type: POSTGRES_18
