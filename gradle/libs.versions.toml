@@ -9,9 +9,9 @@ sykepenger-logging = "20261201.1521"
 mockk = "1.14.12"
 smiley4-ktor-openapi-tools = "5.7.0"
 smiley4-schema-kenerator = "2.7.2"
-tbd-libs = "20261201.1510"
+tbd-libs = "20261202.0840"
 rapidsAndRivers = "2026111908531795074794"
-sykepengerGradlePlugins = "20261201.2040"
+sykepengerGradlePlugins = "20261202.0800"
 testcontainers = "2.0.5"
 
 [libraries]
