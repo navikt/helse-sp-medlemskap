@@ -4,7 +4,7 @@ kotlinx-coroutines = "1.11.0"
 # Må følge Kotlin-versjonen som no.nav.sykepenger.kotlin-pluginen bruker
 kotlin = "2.4.21"
 kotlinx-serialization-json = "1.13.0"
-ktor = "3.6.1"
+ktor = "3.6.2"
 sykepenger-logging = "20261201.1521"
 mockk = "1.14.12"
 smiley4-ktor-openapi-tools = "5.7.0"
