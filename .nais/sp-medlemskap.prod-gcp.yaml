@@ -11,6 +11,9 @@ spec:
   gcp:
     sqlInstances:
       - type: POSTGRES_18
+        maintenance:
+          day: 1
+          hour: 3 # UTC: kl. 04 norsk vintertid, kl. 05 sommertid
         name: sp-medlemskap
         diskAutoresize: true
         pointInTimeRecovery: true
