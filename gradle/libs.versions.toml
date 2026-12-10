@@ -2,7 +2,7 @@
 flyway = "13.13.0"
 kotlinx-coroutines = "1.11.0"
 # Må følge Kotlin-versjonen som no.nav.sykepenger.kotlin-pluginen bruker
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotlinx-serialization-json = "1.13.0"
 ktor = "3.6.2"
 sykepenger-logging = "20261201.1521"
@@ -11,13 +11,13 @@ smiley4-ktor-openapi-tools = "5.7.0"
 smiley4-schema-kenerator = "2.7.2"
 tbd-libs = "20261202.0840"
 rapidsAndRivers = "2026111908531795074794"
-sykepengerGradlePlugins = "20261202.0800"
+sykepengerGradlePlugins = "20261209.1504"
 testcontainers = "2.0.5"
 
 [libraries]
 flyway-database-postgresql = { module = "org.flywaydb:flyway-database-postgresql", version.ref = "flyway" }
 hikaricp = "com.zaxxer:HikariCP:7.1.0"
-cloud-sql-postgres-socket-factory = "com.google.cloud.sql:postgres-socket-factory:1.31.1"
+cloud-sql-postgres-socket-factory = "com.google.cloud.sql:postgres-socket-factory:1.31.2"
 httpclient5-fluent = "org.apache.httpcomponents.client5:httpclient5-fluent:5.6.5"
 kotliquery = "com.github.seratch:kotliquery:1.9.1"
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines" }
